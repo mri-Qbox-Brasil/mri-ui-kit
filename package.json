@@ -4,6 +4,7 @@
         "access": "public"
     },
     "version": "4.39.2",
+    "license": "MIT",
     "type": "module",
     "repository": {
         "type": "git",
