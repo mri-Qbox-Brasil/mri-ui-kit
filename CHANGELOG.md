@@ -1,3 +1,10 @@
+## [4.39.3](https://github.com/mri-Qbox-Brasil/mri-ui-kit/compare/v4.39.2...v4.39.3) (2026-11-11)
+
+
+### Bug Fixes
+
+* **atoms:** MriKbd segue o radius do tema, sem passar de 0.35em ([d60ba86](https://github.com/mri-Qbox-Brasil/mri-ui-kit/commit/d60ba865f333da91efe8ed35f5c1555ac6338940))
+
 ## [4.39.2](https://github.com/mri-Qbox-Brasil/mri-ui-kit/compare/v4.39.1...v4.39.2) (2026-11-03)
 
 
