@@ -1,3 +1,10 @@
+## [4.39.4](https://github.com/mri-Qbox-Brasil/mri-ui-kit/compare/v4.39.3...v4.39.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **css:** comentário do applyUiConfig não vira mais regra inválida no style.css, que quebrava o build com vite 8 ([6a12f1f](https://github.com/mri-Qbox-Brasil/mri-ui-kit/commit/6a12f1f7a9d6ecb438d4af82c85ceb801f66e2ef))
+
 ## [4.39.3](https://github.com/mri-Qbox-Brasil/mri-ui-kit/compare/v4.39.2...v4.39.3) (2026-11-11)
 
 
