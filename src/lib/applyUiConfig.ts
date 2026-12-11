@@ -113,9 +113,7 @@ export function applyUiConfig(cfg: MriUiConfig | null | undefined): void {
 
   if (cfg.progressStyle) root.style.setProperty('--ui-progress-style', cfg.progressStyle)
 
-  // Shape dos toggles on/off (MriSwitch + toggles inline). Default 'follow'
-  // segue o --radius; 'square' zera; 'round' vira pill. Vars consumidas com
-  // rounded-[var(--ui-switch-*-radius)].
+  // Toggle shape: 'follow' tracks --radius, 'square' zeroes it, 'round' makes a pill (no class-like text here, Tailwind scans comments).
   if (cfg.switchStyle === 'square') {
     root.style.setProperty('--ui-switch-track-radius', '0px')
     root.style.setProperty('--ui-switch-knob-radius', '0px')
